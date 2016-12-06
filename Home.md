@@ -5,6 +5,7 @@
 - nginx
 - httpd
 - PHP 7
+- nodejs
 
 ## 工具
 
