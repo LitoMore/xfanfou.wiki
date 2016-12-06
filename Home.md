@@ -18,5 +18,10 @@
 
 ```bash
 $ pcs npm install gulp-cli -g
+```
+
+以及
+
+```bash
 $ pcs git clone https://github.com/LitoMore/gitmad.git
 ```
