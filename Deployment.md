@@ -61,5 +61,4 @@ $ php artisan serve --port=80
 
 ### 通过 Apache 或 nginx
 
-1. 请确保开启了伪静态
-2. 请将网站根目录指向 `YOURPATH/xfanfou/public`，而不是 `YOURPATH/xfanfou`
+1. 请将网站根目录指向 `YOURPATH/xfanfou/public`，而不是 `YOURPATH/xfanfou`
