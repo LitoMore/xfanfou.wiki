@@ -12,7 +12,7 @@
 
 使用 `screen -r shadowsocks` 命令查看 shadowsocks 启动情况
 
-如果进程服务处于停止状态则输入 `sslocal -c ~/ss-config.json` 重新开启
+如果服务处于停止状态则输入 `sslocal -c ~/ss-config.json` 重新开启
 
 已将 `pcs` 设置为 `proxychains4` 的别名，使用方法如下
 
