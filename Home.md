@@ -3,7 +3,7 @@
 ## 克隆项目
 
 ```none
-$ git clone git@gitmad.com:LitoMore/xfanfou.git
+$ git clone git@github.com:LitoMore/xfanfou.git
 ```
 
 ## 配置环境文件
